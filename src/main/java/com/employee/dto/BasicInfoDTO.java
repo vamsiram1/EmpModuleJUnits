@@ -43,7 +43,7 @@ public class BasicInfoDTO {
 	private Integer empWorkModeId; // Working Mode
 	private Integer replacedByEmpId; // Replacement Employee
 	private Integer joinTypeId; // Joining As
-// Mode of Hiring
+	// Mode of Hiring
 	
 	// Contract dates - required when joinTypeId = 4 (Contract)
 	private Date contractStartDate; // Contract start date

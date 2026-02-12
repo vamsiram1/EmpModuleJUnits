@@ -1,0 +1,7 @@
+﻿"Method","Missed","Covered"
+"prepareEmpPfDetailsEntity","4","12"
+"prepareEmployeeEntity","13","67"
+"prepareEmpDetailsEntity","14","20"
+"updateEmployeeEntity","22","74"
+"updateEmpDetailsFields","6","24"
+"updateEmpDetailsFieldsExceptEmail","13","15"

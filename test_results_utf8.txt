@@ -1,0 +1,426 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< com.employee:EmployeeModule >---------------------
+[INFO] Building EmployeeModule 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- jacoco:0.8.11:prepare-agent (prepare-agent) @ EmployeeModule ---
+[INFO] argLine set to -javaagent:C:\\Users\\ADMIN\\.m2\\repository\\org\\jacoco\\org.jacoco.agent\\0.8.11\\org.jacoco.agent-0.8.11-runtime.jar=destfile=C:\\Users\\ADMIN\\Desktop\\payment\\employeeModule\\FinalEmployeeModuleWithpuChanges\\target\\jacoco.exec
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ EmployeeModule ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ EmployeeModule ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ EmployeeModule ---
+[INFO] Copying 0 resource from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ EmployeeModule ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ EmployeeModule ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.employee.service.DropDownServiceTest
+mvn : Java HotSpot(TM) 64-Bit 
+Server VM warning: Sharing is 
+only supported for boot 
+loader classes because 
+bootstrap classpath has been 
+appended
+At line:1 char:1
++ mvn test "-Dtest=DropDownSer
+viceTest,EmpExamIntegrationSer
+viceTest" > ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~
+    + CategoryInfo          : 
+    NotSpecified: (Java HotS  
+  pot(TM...s been appended:   
+ String) [], RemoteExcepti    
+on
+    + FullyQualifiedErrorId : 
+    NativeCommandError
+ 
+[ERROR] Tests run: 50, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 4.415 s <<< FAILURE! -- in com.employee.service.DropDownServiceTest
+[ERROR] com.employee.service.DropDownServiceTest.testGetActiveCampusById_NoMainBuilding -- Time elapsed: 0.022 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <0> but was: <null>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:538)
+	at com.employee.service.DropDownServiceTest.testGetActiveCampusById_NoMainBuilding(DropDownServiceTest.java:283)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
+[INFO] Running com.employee.service.EmpExamIntegrationServiceTest
+Fetching Results from: https://testreportsapi.scaits.net/scaits/getEmpTestResult?empPayrollId=TEMP001
+Deactivated 1 old results for: TEMP001
+Saved Exam Result for: TEMP001
+Fetching Results from: https://testreportsapi.scaits.net/scaits/getEmpTestResult?empPayrollId=TEMP001
+Date Parse Error: Unparseable 
+date: "invalid-date"
+Saved Exam Result for: TEMP001
+Fetching Results from: https://testreportsapi.scaits.net/scaits/getEmpTestResult?empPayrollId=TEMP001
+Error Fetching Exam Result: 
+API Down
+java.lang.RuntimeException: 
+API Down
+	at org.springframework.web.cl
+ient.RestTemplate.exchange(Res
+tTemplate.java:681)
+	at com.employee.service.EmpEx
+amIntegrationService.fetchExam
+Result(EmpExamIntegrationServi
+ce.java:93)
+	at com.employee.service.EmpEx
+amIntegrationServiceTest.testF
+etchExamResult_ApiError(EmpExa
+mIntegrationServiceTest.java:1
+67)
+	at java.base/jdk.internal.ref
+lect.NativeMethodAccessorImpl.
+invoke0(Native Method)
+	at java.base/jdk.internal.ref
+lect.NativeMethodAccessorImpl.
+invoke(NativeMethodAccessorImp
+l.java:77)
+	at java.base/jdk.internal.ref
+lect.DelegatingMethodAccessorI
+mpl.invoke(DelegatingMethodAcc
+essorImpl.java:43)
+	at java.base/java.lang.reflec
+t.Method.invoke(Method.java:56
+8)
+	at org.junit.platform.commons
+.util.ReflectionUtils.invokeMe
+thod(ReflectionUtils.java:775)
+	at org.junit.platform.commons
+.support.ReflectionSupport.inv
+okeMethod(ReflectionSupport.ja
+va:479)
+	at org.junit.jupiter.engine.e
+xecution.MethodInvocation.proc
+eed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.e
+xecution.InvocationInterceptor
+Chain$ValidatingInvocation.pro
+ceed(InvocationInterceptorChai
+n.java:131)
+	at org.junit.jupiter.engine.e
+xtension.TimeoutExtension.inte
+rcept(TimeoutExtension.java:16
+1)
+	at org.junit.jupiter.engine.e
+xtension.TimeoutExtension.inte
+rceptTestableMethod(TimeoutExt
+ension.java:152)
+	at org.junit.jupiter.engine.e
+xtension.TimeoutExtension.inte
+rceptTestMethod(TimeoutExtensi
+on.java:91)
+	at org.junit.jupiter.engine.e
+xecution.InterceptingExecutabl
+eInvoker$ReflectiveInterceptor
+Call.lambda$ofVoidMethod$0(Int
+erceptingExecutableInvoker.jav
+a:112)
+	at org.junit.jupiter.engine.e
+xecution.InterceptingExecutabl
+eInvoker.lambda$invoke$0(Inter
+ceptingExecutableInvoker.java:
+94)
+	at org.junit.jupiter.engine.e
+xecution.InvocationInterceptor
+Chain$InterceptedInvocation.pr
+oceed(InvocationInterceptorCha
+in.java:106)
+	at org.junit.jupiter.engine.e
+xecution.InvocationInterceptor
+Chain.proceed(InvocationInterc
+eptorChain.java:64)
+	at org.junit.jupiter.engine.e
+xecution.InvocationInterceptor
+Chain.chainAndInvoke(Invocatio
+nInterceptorChain.java:45)
+	at org.junit.jupiter.engine.e
+xecution.InvocationInterceptor
+Chain.invoke(InvocationInterce
+ptorChain.java:37)
+	at org.junit.jupiter.engine.e
+xecution.InterceptingExecutabl
+eInvoker.invoke(InterceptingEx
+ecutableInvoker.java:93)
+	at org.junit.jupiter.engine.e
+xecution.InterceptingExecutabl
+eInvoker.invoke(InterceptingEx
+ecutableInvoker.java:87)
+	at org.junit.jupiter.engine.d
+escriptor.TestMethodTestDescri
+ptor.lambda$invokeTestMethod$7
+(TestMethodTestDescriptor.java
+:216)
+	at org.junit.platform.engine.
+support.hierarchical.Throwable
+Collector.execute(ThrowableCol
+lector.java:73)
+	at org.junit.jupiter.engine.d
+escriptor.TestMethodTestDescri
+ptor.invokeTestMethod(TestMeth
+odTestDescriptor.java:212)
+	at org.junit.jupiter.engine.d
+escriptor.TestMethodTestDescri
+ptor.execute(TestMethodTestDes
+criptor.java:137)
+	at org.junit.jupiter.engine.d
+escriptor.TestMethodTestDescri
+ptor.execute(TestMethodTestDes
+criptor.java:69)
+	at org.junit.platform.engine.
+support.hierarchical.NodeTestT
+ask.lambda$executeRecursively$
+6(NodeTestTask.java:156)
+	at org.junit.platform.engine.
+support.hierarchical.Throwable
+Collector.execute(ThrowableCol
+lector.java:73)
+	at org.junit.platform.engine.
+support.hierarchical.NodeTestT
+ask.lambda$executeRecursively$
+8(NodeTestTask.java:146)
+	at org.junit.platform.engine.
+support.hierarchical.Node.arou
+nd(Node.java:137)
+	at org.junit.platform.engine.
+support.hierarchical.NodeTestT
+ask.lambda$executeRecursively$
+9(NodeTestTask.java:144)
+	at org.junit.platform.engine.
+support.hierarchical.Throwable
+Collector.execute(ThrowableCol
+lector.java:73)
+	at org.junit.platform.engine.
+support.hierarchical.NodeTestT
+ask.executeRecursively(NodeTes
+tTask.java:143)
+	at org.junit.platform.engine.
+support.hierarchical.NodeTestT
+ask.execute(NodeTestTask.java:
+100)
+	at java.base/java.util.ArrayL
+ist.forEach(ArrayList.java:151
+1)
+	at org.junit.platform.engine.
+support.hierarchical.SameThrea
+dHierarchicalTestExecutorServi
+ce.invokeAll(SameThreadHierarc
+hicalTestExecutorService.java:
+41)
+	at org.junit.platform.engine.
+support.hierarchical.NodeTestT
+ask.lambda$executeRecursively$
+6(NodeTestTask.java:160)
+	at org.junit.platform.engine.
+support.hierarchical.Throwable
+Collector.execute(ThrowableCol
+lector.java:73)
+	at org.junit.platform.engine.
+support.hierarchical.NodeTestT
+ask.lambda$executeRecursively$
+8(NodeTestTask.java:146)
+	at org.junit.platform.engine.
+support.hierarchical.Node.arou
+nd(Node.java:137)
+	at org.junit.platform.engine.
+support.hierarchical.NodeTestT
+ask.lambda$executeRecursively$
+9(NodeTestTask.java:144)
+	at org.junit.platform.engine.
+support.hierarchical.Throwable
+Collector.execute(ThrowableCol
+lector.java:73)
+	at org.junit.platform.engine.
+support.hierarchical.NodeTestT
+ask.executeRecursively(NodeTes
+tTask.java:143)
+	at org.junit.platform.engine.
+support.hierarchical.NodeTestT
+ask.execute(NodeTestTask.java:
+100)
+	at java.base/java.util.ArrayL
+ist.forEach(ArrayList.java:151
+1)
+	at org.junit.platform.engine.
+support.hierarchical.SameThrea
+dHierarchicalTestExecutorServi
+ce.invokeAll(SameThreadHierarc
+hicalTestExecutorService.java:
+41)
+	at org.junit.platform.engine.
+support.hierarchical.NodeTestT
+ask.lambda$executeRecursively$
+6(NodeTestTask.java:160)
+	at org.junit.platform.engine.
+support.hierarchical.Throwable
+Collector.execute(ThrowableCol
+lector.java:73)
+	at org.junit.platform.engine.
+support.hierarchical.NodeTestT
+ask.lambda$executeRecursively$
+8(NodeTestTask.java:146)
+	at org.junit.platform.engine.
+support.hierarchical.Node.arou
+nd(Node.java:137)
+	at org.junit.platform.engine.
+support.hierarchical.NodeTestT
+ask.lambda$executeRecursively$
+9(NodeTestTask.java:144)
+	at org.junit.platform.engine.
+support.hierarchical.Throwable
+Collector.execute(ThrowableCol
+lector.java:73)
+	at org.junit.platform.engine.
+support.hierarchical.NodeTestT
+ask.executeRecursively(NodeTes
+tTask.java:143)
+	at org.junit.platform.engine.
+support.hierarchical.NodeTestT
+ask.execute(NodeTestTask.java:
+100)
+	at org.junit.platform.engine.
+support.hierarchical.SameThrea
+dHierarchicalTestExecutorServi
+ce.submit(SameThreadHierarchic
+alTestExecutorService.java:35)
+	at org.junit.platform.engine.
+support.hierarchical.Hierarchi
+calTestExecutor.execute(Hierar
+chicalTestExecutor.java:57)
+	at org.junit.platform.engine.
+support.hierarchical.Hierarchi
+calTestEngine.execute(Hierarch
+icalTestEngine.java:54)
+	at org.junit.platform.launche
+r.core.EngineExecutionOrchestr
+ator.execute(EngineExecutionOr
+chestrator.java:201)
+	at org.junit.platform.launche
+r.core.EngineExecutionOrchestr
+ator.execute(EngineExecutionOr
+chestrator.java:170)
+	at org.junit.platform.launche
+r.core.EngineExecutionOrchestr
+ator.execute(EngineExecutionOr
+chestrator.java:94)
+	at org.junit.platform.launche
+r.core.EngineExecutionOrchestr
+ator.lambda$execute$0(EngineEx
+ecutionOrchestrator.java:59)
+	at org.junit.platform.launche
+r.core.EngineExecutionOrchestr
+ator.withInterceptedStreams(En
+gineExecutionOrchestrator.java
+:142)
+	at org.junit.platform.launche
+r.core.EngineExecutionOrchestr
+ator.execute(EngineExecutionOr
+chestrator.java:58)
+	at org.junit.platform.launche
+r.core.DefaultLauncher.execute
+(DefaultLauncher.java:103)
+	at org.junit.platform.launche
+r.core.DefaultLauncher.execute
+(DefaultLauncher.java:85)
+	at org.junit.platform.launche
+r.core.DelegatingLauncher.exec
+ute(DelegatingLauncher.java:47
+)
+	at org.junit.platform.launche
+r.core.InterceptingLauncher.la
+mbda$execute$1(InterceptingLau
+ncher.java:39)
+	at org.junit.platform.launche
+r.core.ClasspathAlignmentCheck
+ingLauncherInterceptor.interce
+pt(ClasspathAlignmentCheckingL
+auncherInterceptor.java:25)
+	at org.junit.platform.launche
+r.core.InterceptingLauncher.ex
+ecute(InterceptingLauncher.jav
+a:38)
+	at org.junit.platform.launche
+r.core.DelegatingLauncher.exec
+ute(DelegatingLauncher.java:47
+)
+	at org.apache.maven.surefire.
+junitplatform.LauncherAdapter.
+executeWithoutCancellationToke
+n(LauncherAdapter.java:60)
+	at org.apache.maven.surefire.
+junitplatform.LauncherAdapter.
+execute(LauncherAdapter.java:5
+2)
+	at org.apache.maven.surefire.
+junitplatform.JUnitPlatformPro
+vider.execute(JUnitPlatformPro
+vider.java:203)
+	at org.apache.maven.surefire.
+junitplatform.JUnitPlatformPro
+vider.invokeAllTests(JUnitPlat
+formProvider.java:168)
+	at org.apache.maven.surefire.
+junitplatform.JUnitPlatformPro
+vider.invoke(JUnitPlatformProv
+ider.java:136)
+	at org.apache.maven.surefire.
+booter.ForkedBooter.runSuitesI
+nProcess(ForkedBooter.java:385
+)
+	at org.apache.maven.surefire.
+booter.ForkedBooter.execute(Fo
+rkedBooter.java:162)
+	at org.apache.maven.surefire.
+booter.ForkedBooter.run(Forked
+Booter.java:507)
+	at org.apache.maven.surefire.
+booter.ForkedBooter.main(Forke
+dBooter.java:495)
+--- SYNCING EMP: TEMP001 ---
+{}
+--------------------------------
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.816 s -- in com.employee.service.EmpExamIntegrationServiceTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   DropDownServiceTest.testGetActiveCampusById_NoMainBuilding:283 expected: <0> but was: <null>
+[INFO] 
+[ERROR] Tests run: 57, Failures: 1, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  9.903 s
+[INFO] Finished at: 2026-02-02T12:44:36+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.5.4:test (default-test) on project EmployeeModule: There are test failures.
+[ERROR] 
+[ERROR] See C:\Users\ADMIN\Desktop\payment\employeeModule\FinalEmployeeModuleWithpuChanges\target\surefire-reports for the individual test results.
+[ERROR] See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

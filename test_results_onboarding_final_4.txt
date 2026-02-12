@@ -1,0 +1,324 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< com.employee:EmployeeModule >---------------------
+[INFO] Building EmployeeModule 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- jacoco:0.8.11:prepare-agent (prepare-agent) @ EmployeeModule ---
+[INFO] argLine set to -javaagent:C:\\Users\\ADMIN\\.m2\\repository\\org\\jacoco\\org.jacoco.agent\\0.8.11\\org.jacoco.agent-0.8.11-runtime.jar=destfile=C:\\Users\\ADMIN\\Desktop\\payment\\employeeModule\\FinalEmployeeModuleWithpuChanges\\target\\jacoco.exec
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ EmployeeModule ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ EmployeeModule ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ EmployeeModule ---
+[INFO] Copying 0 resource from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ EmployeeModule ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 9 source files with javac [debug parameters release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ EmployeeModule ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.employee.service.EmployeeOnboardingServiceTest
+11:40:29.727 [main] INFO com.employee.service.EmployeeOnboardingService -- Creating NEW employee and generating/validating temp_payroll_id. HR Employee ID (created_by): 100
+11:40:29.765 [main] INFO com.employee.service.EmployeeOnboardingService -- Base key for temp_payroll_id generation using HR Employee's campus code: TEMP101
+11:40:29.766 [main] INFO com.employee.service.EmployeeOnboardingService -- Received values - tempPayrollId: 'null', aadharNum: '123456789012', phoneNumber: 9876543210
+11:40:29.766 [main] INFO com.employee.service.EmployeeOnboardingService -- tempPayrollId NOT provided from frontend. Checking aadhar OR phone in SkillTestDetails, Employee, and EmpDetails tables...
+11:40:29.767 [main] INFO com.employee.service.EmployeeOnboardingService -- Employee with Aadhaar number '123456789012' exists but is INACTIVE (emp_id: 400). Allowing new tempPayrollId generation.
+11:40:29.767 [main] INFO com.employee.service.EmployeeOnboardingService -- Employee NOT found in SkillTestDetails, Employee, or EmpDetails tables. Generating new tempPayrollId...
+11:40:29.768 [main] INFO com.employee.service.EmployeeOnboardingService -- Max tempPayrollId in SkillTestDetails: TEMP1010005
+11:40:29.768 [main] INFO com.employee.service.EmployeeOnboardingService -- Max tempPayrollId in Employee: TEMP1010002
+11:40:29.768 [main] INFO com.employee.service.EmployeeOnboardingService -- Generated new tempPayrollId: TEMP1010006 (next value: 6)
+11:40:29.768 [main] INFO com.employee.service.EmployeeOnboardingService -- ? All validations passed. Proceeding with entity preparation and database save...
+11:40:29.770 [main] INFO com.employee.service.EmployeeOnboardingService -- ? INSERT MODE: Creating new employee with temp_payroll_id: TEMP1010006 (app status set to 'Incompleted')
+11:40:29.773 [main] INFO com.employee.service.EmployeeOnboardingService -- Created new EmpDetails for employee (emp_id: 500)
+11:40:29.773 [main] INFO com.employee.service.EmployeeOnboardingService -- Created new EmpPfDetails for employee (emp_id: 500)
+11:40:29.773 [main] INFO com.employee.service.EmployeeOnboardingService -- ? Successfully created NEW employee (emp_id: 500) with tempPayrollId 'TEMP1010006'. Created by HR Employee (emp_id: 100)
+11:40:29.860 [main] INFO com.employee.service.EmployeeOnboardingService -- Creating NEW employee and generating/validating temp_payroll_id. HR Employee ID (created_by): 100
+11:40:29.861 [main] INFO com.employee.service.EmployeeOnboardingService -- Base key for temp_payroll_id generation using HR Employee's campus code: TEMP101
+11:40:29.861 [main] INFO com.employee.service.EmployeeOnboardingService -- Received values - tempPayrollId: '', aadharNum: 'null', phoneNumber: 9876543210
+11:40:29.863 [main] ERROR com.employee.service.EmployeeOnboardingService -- ? Validation failed: aadharNum is null or empty. Received BasicInfoDTO: BasicInfoDTO(empId=null, modeOfHiringId=null, firstName=null, lastName=null, dateOfJoin=null, primaryMobileNo=9876543210, email=null, genderId=null, referenceEmpId=null, hiredByEmpId=null, managerId=null, categoryId=null, reportingManagerId=null, empTypeId=null, qualificationId=null, empWorkModeId=null, replacedByEmpId=null, joinTypeId=null, contractStartDate=null, contractEndDate=null, adhaarName=null, dateOfBirth=null, adhaarNo=null, aadharEnrolmentNum=null, pancardNum=null, bloodGroupId=null, casteId=null, religionId=null, maritalStatusId=null, emergencyPhNo=null, emergencyRelationId=null, sscNo=null, sscNotAvailable=null, preUanNum=null, preEsiNum=null, campusId=null, buildingId=null, totalExperience=null, profilePicture=null, createdBy=null, updatedBy=null, tempPayrollId=, preChaitanyaId=null, age=null, fatherName=null, uanNo=null)
+11:40:29.914 [main] INFO com.employee.service.EmployeeOnboardingService -- Creating NEW employee and generating/validating temp_payroll_id. HR Employee ID (created_by): 100
+11:40:29.915 [main] INFO com.employee.service.EmployeeOnboardingService -- Base key for temp_payroll_id generation using HR Employee's campus code: TEMP101
+11:40:29.915 [main] INFO com.employee.service.EmployeeOnboardingService -- Received values - tempPayrollId: '', aadharNum: '123456789012', phoneNumber: null
+11:40:29.915 [main] ERROR com.employee.service.EmployeeOnboardingService -- ? Validation failed: primaryMobileNo is null. Received BasicInfoDTO: BasicInfoDTO(empId=null, modeOfHiringId=null, firstName=null, lastName=null, dateOfJoin=null, primaryMobileNo=null, email=null, genderId=null, referenceEmpId=null, hiredByEmpId=null, managerId=null, categoryId=null, reportingManagerId=null, empTypeId=null, qualificationId=null, empWorkModeId=null, replacedByEmpId=null, joinTypeId=null, contractStartDate=null, contractEndDate=null, adhaarName=null, dateOfBirth=null, adhaarNo=123456789012, aadharEnrolmentNum=null, pancardNum=null, bloodGroupId=null, casteId=null, religionId=null, maritalStatusId=null, emergencyPhNo=null, emergencyRelationId=null, sscNo=null, sscNotAvailable=null, preUanNum=null, preEsiNum=null, campusId=null, buildingId=null, totalExperience=null, profilePicture=null, createdBy=null, updatedBy=null, tempPayrollId=, preChaitanyaId=null, age=null, fatherName=null, uanNo=null)
+11:40:29.929 [main] INFO com.employee.service.EmployeeOnboardingService -- Creating NEW employee and generating/validating temp_payroll_id. HR Employee ID (created_by): 100
+11:40:29.931 [main] INFO com.employee.service.EmployeeOnboardingService -- Base key for temp_payroll_id generation using HR Employee's campus code: TEMP101
+11:40:29.931 [main] INFO com.employee.service.EmployeeOnboardingService -- Received values - tempPayrollId: 'TEMP1010001', aadharNum: '123456789012', phoneNumber: 9876543210
+11:40:29.931 [main] INFO com.employee.service.EmployeeOnboardingService -- tempPayrollId provided from frontend: TEMP1010001
+11:40:29.931 [main] INFO com.employee.service.EmployeeOnboardingService -- ? tempPayrollId 'TEMP1010001' found in Employee table (emp_id: 1600) but NOT in SkillTestDetails. UPDATE MODE: Will update existing employee and email if provided.
+11:40:29.931 [main] INFO com.employee.service.EmployeeOnboardingService -- ? All validations passed. Proceeding with entity preparation and database save...
+11:40:29.931 [main] INFO com.employee.service.EmployeeOnboardingService -- ? UPDATE MODE: Updating existing employee (emp_id: 1600)
+11:40:29.933 [main] INFO com.employee.service.EmployeeOnboardingService -- Updated existing EmpDetails for employee (emp_id: 1600) - email excluded from update
+11:40:29.933 [main] INFO com.employee.service.EmployeeOnboardingService -- Created new EmpPfDetails for employee (emp_id: 1600)
+11:40:29.933 [main] INFO com.employee.service.EmployeeOnboardingService -- ? Successfully UPDATED employee (emp_id: 1600) with tempPayrollId 'TEMP1010001'. Updated by HR Employee (emp_id: 100)
+11:40:29.985 [main] INFO com.employee.service.EmployeeOnboardingService -- Creating NEW employee and generating/validating temp_payroll_id. HR Employee ID (created_by): 100
+11:40:29.986 [main] INFO com.employee.service.EmployeeOnboardingService -- Base key for temp_payroll_id generation using HR Employee's campus code: TEMP101
+11:40:29.987 [main] INFO com.employee.service.EmployeeOnboardingService -- Received values - tempPayrollId: 'null', aadharNum: '123456789012', phoneNumber: 9876543210
+11:40:29.987 [main] INFO com.employee.service.EmployeeOnboardingService -- tempPayrollId NOT provided from frontend. Checking aadhar OR phone in SkillTestDetails, Employee, and EmpDetails tables...
+11:40:29.987 [main] INFO com.employee.service.EmployeeOnboardingService -- Employee NOT found in SkillTestDetails, Employee, or EmpDetails tables. Generating new tempPayrollId...
+11:40:29.987 [main] INFO com.employee.service.EmployeeOnboardingService -- Max tempPayrollId in SkillTestDetails: null
+11:40:29.987 [main] INFO com.employee.service.EmployeeOnboardingService -- Max tempPayrollId in Employee: null
+11:40:29.987 [main] INFO com.employee.service.EmployeeOnboardingService -- Generated new tempPayrollId: TEMP1010001 (next value: 1)
+11:40:29.987 [main] INFO com.employee.service.EmployeeOnboardingService -- ? All validations passed. Proceeding with entity preparation and database save...
+11:40:29.987 [main] INFO com.employee.service.EmployeeOnboardingService -- ? INSERT MODE: Creating new employee with temp_payroll_id: TEMP1010001 (app status set to 'Incompleted')
+11:40:29.989 [main] INFO com.employee.service.EmployeeOnboardingService -- Updated existing EmpDetails found by email during INSERT for employee (emp_id: 1300), email: inactive@test.com
+11:40:29.989 [main] INFO com.employee.service.EmployeeOnboardingService -- ? Successfully created NEW employee (emp_id: 1300) with tempPayrollId 'TEMP1010001'. Created by HR Employee (emp_id: 100)
+11:40:30.001 [main] INFO com.employee.service.EmployeeOnboardingService -- Creating NEW employee and generating/validating temp_payroll_id. HR Employee ID (created_by): 100
+11:40:30.002 [main] INFO com.employee.service.EmployeeOnboardingService -- Base key for temp_payroll_id generation using HR Employee's campus code: TEMP101
+11:40:30.002 [main] INFO com.employee.service.EmployeeOnboardingService -- Received values - tempPayrollId: 'TEMP1010001', aadharNum: '123456789012', phoneNumber: 9876543210
+11:40:30.002 [main] INFO com.employee.service.EmployeeOnboardingService -- tempPayrollId provided from frontend: TEMP1010001
+11:40:30.003 [main] INFO com.employee.service.EmployeeOnboardingService -- ? tempPayrollId 'TEMP1010001' found in SkillTestDetails table but NOT in Employee table. INSERT MODE: Will create new employee.
+11:40:30.003 [main] INFO com.employee.service.EmployeeOnboardingService -- ? All validations passed. Proceeding with entity preparation and database save...
+11:40:30.004 [main] INFO com.employee.service.EmployeeOnboardingService -- ? INSERT MODE: Creating new employee with temp_payroll_id: TEMP1010001 (app status set to 'Incompleted')
+11:40:30.005 [main] INFO com.employee.service.EmployeeOnboardingService -- Created new EmpDetails for employee (emp_id: 200)
+11:40:30.005 [main] INFO com.employee.service.EmployeeOnboardingService -- Created new EmpPfDetails for employee (emp_id: 200)
+11:40:30.005 [main] INFO com.employee.service.EmployeeOnboardingService -- ? Successfully created NEW employee (emp_id: 200) with tempPayrollId 'TEMP1010001'. Created by HR Employee (emp_id: 100)
+11:40:30.017 [main] INFO com.employee.service.EmployeeOnboardingService -- Creating NEW employee and generating/validating temp_payroll_id. HR Employee ID (created_by): 100
+11:40:30.019 [main] INFO com.employee.service.EmployeeOnboardingService -- Creating NEW employee and generating/validating temp_payroll_id. HR Employee ID (created_by): 100
+11:40:30.024 [main] INFO com.employee.service.EmployeeOnboardingService -- Creating NEW employee and generating/validating temp_payroll_id. HR Employee ID (created_by): 100
+11:40:30.026 [main] INFO com.employee.service.EmployeeOnboardingService -- Creating NEW employee and generating/validating temp_payroll_id. HR Employee ID (created_by): 100
+11:40:30.038 [main] INFO com.employee.service.EmployeeOnboardingService -- Creating NEW employee and generating/validating temp_payroll_id. HR Employee ID (created_by): 100
+11:40:30.039 [main] INFO com.employee.service.EmployeeOnboardingService -- Base key for temp_payroll_id generation using HR Employee's campus code: TEMP101
+11:40:30.039 [main] INFO com.employee.service.EmployeeOnboardingService -- Received values - tempPayrollId: 'TEMP1010001', aadharNum: '123456789012', phoneNumber: 9876543210
+11:40:30.039 [main] INFO com.employee.service.EmployeeOnboardingService -- tempPayrollId provided from frontend: TEMP1010001
+11:40:30.040 [main] INFO com.employee.service.EmployeeOnboardingService -- ? tempPayrollId 'TEMP1010001' found in BOTH SkillTestDetails and Employee table (emp_id: 900). UPDATE MODE: Will update existing employee.
+11:40:30.040 [main] INFO com.employee.service.EmployeeOnboardingService -- ? All validations passed. Proceeding with entity preparation and database save...
+11:40:30.040 [main] INFO com.employee.service.EmployeeOnboardingService -- ? UPDATE MODE: Updating existing employee (emp_id: 900)
+11:40:30.041 [main] INFO com.employee.service.EmployeeOnboardingService -- Created new EmpDetails for employee (emp_id: 900)
+11:40:30.041 [main] INFO com.employee.service.EmployeeOnboardingService -- Created new EmpPfDetails for employee (emp_id: 900)
+11:40:30.041 [main] INFO com.employee.service.EmployeeOnboardingService -- ? Successfully UPDATED employee (emp_id: 900) with tempPayrollId 'TEMP1010001'. Updated by HR Employee (emp_id: 100)
+11:40:30.049 [main] INFO com.employee.service.EmployeeOnboardingService -- Creating NEW employee and generating/validating temp_payroll_id. HR Employee ID (created_by): 100
+11:40:30.049 [main] INFO com.employee.service.EmployeeOnboardingService -- Base key for temp_payroll_id generation using HR Employee's campus code: TEMP101
+11:40:30.049 [main] INFO com.employee.service.EmployeeOnboardingService -- Received values - tempPayrollId: 'TEMP1010001', aadharNum: '123456789012', phoneNumber: 9876543210
+11:40:30.049 [main] INFO com.employee.service.EmployeeOnboardingService -- tempPayrollId provided from frontend: TEMP1010001
+11:40:30.049 [main] INFO com.employee.service.EmployeeOnboardingService -- ? tempPayrollId 'TEMP1010001' found in BOTH SkillTestDetails and Employee table (emp_id: 1200). UPDATE MODE: Will update existing employee.
+11:40:30.050 [main] INFO com.employee.service.EmployeeOnboardingService -- ? All validations passed. Proceeding with entity preparation and database save...
+11:40:30.050 [main] INFO com.employee.service.EmployeeOnboardingService -- ? UPDATE MODE: Updating existing employee (emp_id: 1200)
+11:40:30.050 [main] INFO com.employee.service.EmployeeOnboardingService -- Created new EmpDetails for employee (emp_id: 1200)
+11:40:30.050 [main] INFO com.employee.service.EmployeeOnboardingService -- ? Successfully UPDATED employee (emp_id: 1200) with tempPayrollId 'TEMP1010001'. Updated by HR Employee (emp_id: 100)
+11:40:30.061 [main] INFO com.employee.service.EmployeeOnboardingService -- Creating NEW employee and generating/validating temp_payroll_id. HR Employee ID (created_by): 100
+11:40:30.063 [main] INFO com.employee.service.EmployeeOnboardingService -- Base key for temp_payroll_id generation using HR Employee's campus code: TEMP101
+11:40:30.063 [main] INFO com.employee.service.EmployeeOnboardingService -- Received values - tempPayrollId: 'null', aadharNum: '123456789012', phoneNumber: 9876543210
+11:40:30.063 [main] INFO com.employee.service.EmployeeOnboardingService -- tempPayrollId NOT provided from frontend. Checking aadhar OR phone in SkillTestDetails, Employee, and EmpDetails tables...
+11:40:30.064 [main] INFO com.employee.service.EmployeeOnboardingService -- Employee NOT found in SkillTestDetails, Employee, or EmpDetails tables. Generating new tempPayrollId...
+11:40:30.064 [main] INFO com.employee.service.EmployeeOnboardingService -- Max tempPayrollId in SkillTestDetails: TEMP101MALFORMED
+11:40:30.065 [main] INFO com.employee.service.EmployeeOnboardingService -- Max tempPayrollId in Employee: TEMP101XXXX
+11:40:30.065 [main] WARN com.employee.service.EmployeeOnboardingService -- Could not parse number part from SkillTestDetails: TEMP101MALFORMED
+11:40:30.065 [main] WARN com.employee.service.EmployeeOnboardingService -- Could not parse number part from Employee: TEMP101XXXX
+11:40:30.065 [main] INFO com.employee.service.EmployeeOnboardingService -- Generated new tempPayrollId: TEMP1010001 (next value: 1)
+11:40:30.065 [main] INFO com.employee.service.EmployeeOnboardingService -- ? All validations passed. Proceeding with entity preparation and database save...
+11:40:30.065 [main] INFO com.employee.service.EmployeeOnboardingService -- ? INSERT MODE: Creating new employee with temp_payroll_id: TEMP1010001 (app status set to 'Incompleted')
+11:40:30.067 [main] INFO com.employee.service.EmployeeOnboardingService -- Created new EmpDetails for employee (emp_id: 0)
+11:40:30.068 [main] INFO com.employee.service.EmployeeOnboardingService -- Created new EmpPfDetails for employee (emp_id: 0)
+11:40:30.068 [main] INFO com.employee.service.EmployeeOnboardingService -- ? Successfully created NEW employee (emp_id: 0) with tempPayrollId 'TEMP1010001'. Created by HR Employee (emp_id: 100)
+11:40:30.080 [main] INFO com.employee.service.EmployeeOnboardingService -- Creating NEW employee and generating/validating temp_payroll_id. HR Employee ID (created_by): 100
+11:40:30.080 [main] INFO com.employee.service.EmployeeOnboardingService -- Base key for temp_payroll_id generation using HR Employee's campus code: TEMP101
+11:40:30.081 [main] INFO com.employee.service.EmployeeOnboardingService -- Received values - tempPayrollId: 'TEMP1010001', aadharNum: '123456789012', phoneNumber: 9876543210
+11:40:30.081 [main] INFO com.employee.service.EmployeeOnboardingService -- tempPayrollId provided from frontend: TEMP1010001
+11:40:30.081 [main] INFO com.employee.service.EmployeeOnboardingService -- ? tempPayrollId 'TEMP1010001' found in Employee table (emp_id: 1500) but NOT in SkillTestDetails. UPDATE MODE: Will update existing employee and email if provided.
+11:40:30.082 [main] INFO com.employee.service.EmployeeOnboardingService -- ? All validations passed. Proceeding with entity preparation and database save...
+11:40:30.082 [main] INFO com.employee.service.EmployeeOnboardingService -- ? UPDATE MODE: Updating existing employee (emp_id: 1500)
+11:40:30.084 [main] INFO com.employee.service.EmployeeOnboardingService -- Created new EmpDetails for employee (emp_id: 1500)
+11:40:30.085 [main] INFO com.employee.service.EmployeeOnboardingService -- ? Successfully UPDATED employee (emp_id: 1500) with tempPayrollId 'TEMP1010001'. Updated by HR Employee (emp_id: 100)
+11:40:30.099 [main] INFO com.employee.service.EmployeeOnboardingService -- Creating NEW employee and generating/validating temp_payroll_id. HR Employee ID (created_by): 100
+11:40:30.100 [main] INFO com.employee.service.EmployeeOnboardingService -- Base key for temp_payroll_id generation using HR Employee's campus code: TEMP101
+11:40:30.100 [main] INFO com.employee.service.EmployeeOnboardingService -- Received values - tempPayrollId: 'null', aadharNum: '123456789012', phoneNumber: 9876543210
+11:40:30.100 [main] INFO com.employee.service.EmployeeOnboardingService -- tempPayrollId NOT provided from frontend. Checking aadhar OR phone in SkillTestDetails, Employee, and EmpDetails tables...
+11:40:30.116 [main] INFO com.employee.service.EmployeeOnboardingService -- Creating NEW employee and generating/validating temp_payroll_id. HR Employee ID (created_by): 100
+11:40:30.116 [main] INFO com.employee.service.EmployeeOnboardingService -- Base key for temp_payroll_id generation using HR Employee's campus code: TEMP101
+11:40:30.116 [main] INFO com.employee.service.EmployeeOnboardingService -- Received values - tempPayrollId: 'TEMP1010001', aadharNum: '123456789012', phoneNumber: 9876543210
+11:40:30.117 [main] INFO com.employee.service.EmployeeOnboardingService -- tempPayrollId provided from frontend: TEMP1010001
+11:40:30.117 [main] INFO com.employee.service.EmployeeOnboardingService -- ? tempPayrollId 'TEMP1010001' found in BOTH SkillTestDetails and Employee table (emp_id: 1100). UPDATE MODE: Will update existing employee.
+11:40:30.117 [main] INFO com.employee.service.EmployeeOnboardingService -- ? All validations passed. Proceeding with entity preparation and database save...
+11:40:30.117 [main] INFO com.employee.service.EmployeeOnboardingService -- ? UPDATE MODE: Updating existing employee (emp_id: 1100)
+11:40:30.118 [main] INFO com.employee.service.EmployeeOnboardingService -- Updated existing EmpDetails for employee (emp_id: 1100) - email excluded from update
+11:40:30.119 [main] INFO com.employee.service.EmployeeOnboardingService -- Updated existing EmpPfDetails for employee (emp_id: 1100)
+11:40:30.119 [main] INFO com.employee.service.EmployeeOnboardingService -- ? Successfully UPDATED employee (emp_id: 1100) with tempPayrollId 'TEMP1010001'. Updated by HR Employee (emp_id: 100)
+11:40:30.129 [main] INFO com.employee.service.EmployeeOnboardingService -- Creating NEW employee and generating/validating temp_payroll_id. HR Employee ID (created_by): 100
+11:40:30.132 [main] INFO com.employee.service.EmployeeOnboardingService -- Base key for temp_payroll_id generation using HR Employee's campus code: TEMP101
+11:40:30.132 [main] INFO com.employee.service.EmployeeOnboardingService -- Received values - tempPayrollId: 'null', aadharNum: '123456789012', phoneNumber: 9876543210
+11:40:30.132 [main] INFO com.employee.service.EmployeeOnboardingService -- tempPayrollId NOT provided from frontend. Checking aadhar OR phone in SkillTestDetails, Employee, and EmpDetails tables...
+11:40:30.132 [main] INFO com.employee.service.EmployeeOnboardingService -- Employee NOT found in SkillTestDetails, Employee, or EmpDetails tables. Generating new tempPayrollId...
+11:40:30.132 [main] INFO com.employee.service.EmployeeOnboardingService -- Max tempPayrollId in SkillTestDetails: null
+11:40:30.133 [main] INFO com.employee.service.EmployeeOnboardingService -- Max tempPayrollId in Employee: null
+11:40:30.133 [main] INFO com.employee.service.EmployeeOnboardingService -- Generated new tempPayrollId: TEMP1010001 (next value: 1)
+11:40:30.133 [main] INFO com.employee.service.EmployeeOnboardingService -- ? All validations passed. Proceeding with entity preparation and database save...
+11:40:30.133 [main] INFO com.employee.service.EmployeeOnboardingService -- ? INSERT MODE: Creating new employee with temp_payroll_id: TEMP1010001 (app status set to 'Incompleted')
+11:40:30.133 [main] INFO com.employee.service.EmployeeOnboardingService -- Created new EmpDetails for employee (emp_id: 1400)
+11:40:30.133 [main] INFO com.employee.service.EmployeeOnboardingService -- ? Successfully created NEW employee (emp_id: 1400) with tempPayrollId 'TEMP1010001'. Created by HR Employee (emp_id: 100)
+11:40:30.144 [main] INFO com.employee.service.EmployeeOnboardingService -- Creating NEW employee and generating/validating temp_payroll_id. HR Employee ID (created_by): 100
+11:40:30.145 [main] INFO com.employee.service.EmployeeOnboardingService -- Base key for temp_payroll_id generation using HR Employee's campus code: TEMP101
+11:40:30.145 [main] INFO com.employee.service.EmployeeOnboardingService -- Received values - tempPayrollId: 'TEMP1010001', aadharNum: '123456789012', phoneNumber: 9876543210
+11:40:30.145 [main] INFO com.employee.service.EmployeeOnboardingService -- tempPayrollId provided from frontend: TEMP1010001
+11:40:30.146 [main] INFO com.employee.service.EmployeeOnboardingService -- ? tempPayrollId 'TEMP1010001' found in BOTH SkillTestDetails and Employee table (emp_id: 600). UPDATE MODE: Will update existing employee.
+11:40:30.146 [main] INFO com.employee.service.EmployeeOnboardingService -- ? All validations passed. Proceeding with entity preparation and database save...
+11:40:30.146 [main] INFO com.employee.service.EmployeeOnboardingService -- ? UPDATE MODE: Updating existing employee (emp_id: 600)
+11:40:30.161 [main] INFO com.employee.service.EmployeeOnboardingService -- Creating NEW employee and generating/validating temp_payroll_id. HR Employee ID (created_by): 100
+11:40:30.162 [main] INFO com.employee.service.EmployeeOnboardingService -- Base key for temp_payroll_id generation using HR Employee's campus code: TEMP101
+11:40:30.163 [main] INFO com.employee.service.EmployeeOnboardingService -- Received values - tempPayrollId: 'null', aadharNum: '123456789012', phoneNumber: 9876543210
+11:40:30.163 [main] INFO com.employee.service.EmployeeOnboardingService -- tempPayrollId NOT provided from frontend. Checking aadhar OR phone in SkillTestDetails, Employee, and EmpDetails tables...
+11:40:30.163 [main] INFO com.employee.service.EmployeeOnboardingService -- Employee NOT found in SkillTestDetails, Employee, or EmpDetails tables. Generating new tempPayrollId...
+11:40:30.163 [main] INFO com.employee.service.EmployeeOnboardingService -- Max tempPayrollId in SkillTestDetails: null
+11:40:30.163 [main] INFO com.employee.service.EmployeeOnboardingService -- Max tempPayrollId in Employee: null
+11:40:30.164 [main] INFO com.employee.service.EmployeeOnboardingService -- Generated new tempPayrollId: TEMP1010001 (next value: 1)
+11:40:30.164 [main] INFO com.employee.service.EmployeeOnboardingService -- ? All validations passed. Proceeding with entity preparation and database save...
+11:40:30.164 [main] INFO com.employee.service.EmployeeOnboardingService -- ? INSERT MODE: Creating new employee with temp_payroll_id: TEMP1010001 (app status set to 'Incompleted')
+11:40:30.165 [main] INFO com.employee.service.EmployeeOnboardingService -- Created new EmpDetails for employee (emp_id: 800)
+11:40:30.165 [main] INFO com.employee.service.EmployeeOnboardingService -- Created new EmpPfDetails for employee (emp_id: 800)
+11:40:30.165 [main] INFO com.employee.service.EmployeeOnboardingService -- ? Successfully created NEW employee (emp_id: 800) with tempPayrollId 'TEMP1010001'. Created by HR Employee (emp_id: 100)
+11:40:30.176 [main] INFO com.employee.service.EmployeeOnboardingService -- Creating NEW employee and generating/validating temp_payroll_id. HR Employee ID (created_by): 100
+11:40:30.177 [main] INFO com.employee.service.EmployeeOnboardingService -- Base key for temp_payroll_id generation using HR Employee's campus code: TEMP101
+11:40:30.177 [main] INFO com.employee.service.EmployeeOnboardingService -- Received values - tempPayrollId: 'TEMP1010001', aadharNum: '123456789012', phoneNumber: 9876543210
+11:40:30.177 [main] INFO com.employee.service.EmployeeOnboardingService -- tempPayrollId provided from frontend: TEMP1010001
+11:40:30.177 [main] INFO com.employee.service.EmployeeOnboardingService -- ? tempPayrollId 'TEMP1010001' found in Employee table (emp_id: 1900) but NOT in SkillTestDetails. UPDATE MODE: Will update existing employee and email if provided.
+11:40:30.178 [main] INFO com.employee.service.EmployeeOnboardingService -- ? All validations passed. Proceeding with entity preparation and database save...
+11:40:30.178 [main] INFO com.employee.service.EmployeeOnboardingService -- ? UPDATE MODE: Updating existing employee (emp_id: 1900)
+11:40:30.180 [main] INFO com.employee.service.EmployeeOnboardingService -- Updated existing EmpDetails found by email for employee (emp_id: 1900), email: inactive_update@test.com
+11:40:30.181 [main] INFO com.employee.service.EmployeeOnboardingService -- ? Successfully UPDATED employee (emp_id: 1900) with tempPayrollId 'TEMP1010001'. Updated by HR Employee (emp_id: 100)
+11:40:30.189 [main] INFO com.employee.service.EmployeeOnboardingService -- Creating NEW employee and generating/validating temp_payroll_id. HR Employee ID (created_by): 100
+11:40:30.199 [main] INFO com.employee.service.EmployeeOnboardingService -- Creating NEW employee and generating/validating temp_payroll_id. HR Employee ID (created_by): 100
+11:40:30.200 [main] INFO com.employee.service.EmployeeOnboardingService -- Base key for temp_payroll_id generation using HR Employee's campus code: TEMP101
+11:40:30.200 [main] INFO com.employee.service.EmployeeOnboardingService -- Received values - tempPayrollId: 'null', aadharNum: '0', phoneNumber: 9876543210
+11:40:30.200 [main] ERROR com.employee.service.EmployeeOnboardingService -- ? Validation failed: aadharNum is null or empty. Received BasicInfoDTO: BasicInfoDTO(empId=null, modeOfHiringId=null, firstName=null, lastName=null, dateOfJoin=null, primaryMobileNo=9876543210, email=null, genderId=null, referenceEmpId=null, hiredByEmpId=null, managerId=null, categoryId=null, reportingManagerId=null, empTypeId=null, qualificationId=null, empWorkModeId=null, replacedByEmpId=null, joinTypeId=null, contractStartDate=null, contractEndDate=null, adhaarName=null, dateOfBirth=null, adhaarNo=0, aadharEnrolmentNum=null, pancardNum=null, bloodGroupId=null, casteId=null, religionId=null, maritalStatusId=null, emergencyPhNo=null, emergencyRelationId=null, sscNo=null, sscNotAvailable=null, preUanNum=null, preEsiNum=null, campusId=null, buildingId=null, totalExperience=null, profilePicture=null, createdBy=null, updatedBy=null, tempPayrollId=null, preChaitanyaId=null, age=null, fatherName=null, uanNo=null)
+11:40:30.201 [main] INFO com.employee.service.EmployeeOnboardingService -- Creating NEW employee and generating/validating temp_payroll_id. HR Employee ID (created_by): 100
+11:40:30.202 [main] INFO com.employee.service.EmployeeOnboardingService -- Base key for temp_payroll_id generation using HR Employee's campus code: TEMP101
+11:40:30.202 [main] INFO com.employee.service.EmployeeOnboardingService -- Received values - tempPayrollId: 'null', aadharNum: '123456789012', phoneNumber: 0
+11:40:30.202 [main] ERROR com.employee.service.EmployeeOnboardingService -- ? Validation failed: primaryMobileNo is null. Received BasicInfoDTO: BasicInfoDTO(empId=null, modeOfHiringId=null, firstName=null, lastName=null, dateOfJoin=null, primaryMobileNo=0, email=null, genderId=null, referenceEmpId=null, hiredByEmpId=null, managerId=null, categoryId=null, reportingManagerId=null, empTypeId=null, qualificationId=null, empWorkModeId=null, replacedByEmpId=null, joinTypeId=null, contractStartDate=null, contractEndDate=null, adhaarName=null, dateOfBirth=null, adhaarNo=123456789012, aadharEnrolmentNum=null, pancardNum=null, bloodGroupId=null, casteId=null, religionId=null, maritalStatusId=null, emergencyPhNo=null, emergencyRelationId=null, sscNo=null, sscNotAvailable=null, preUanNum=null, preEsiNum=null, campusId=null, buildingId=null, totalExperience=null, profilePicture=null, createdBy=null, updatedBy=null, tempPayrollId=null, preChaitanyaId=null, age=null, fatherName=null, uanNo=null)
+11:40:30.211 [main] INFO com.employee.service.EmployeeOnboardingService -- Creating NEW employee and generating/validating temp_payroll_id. HR Employee ID (created_by): 100
+11:40:30.226 [main] INFO com.employee.service.EmployeeOnboardingService -- Creating NEW employee and generating/validating temp_payroll_id. HR Employee ID (created_by): 100
+11:40:30.227 [main] ERROR com.employee.service.EmployeeOnboardingService -- ? ERROR: Employee onboarding validation failed in generateOrValidateTempPayrollId. Error: Validation failed
+java.lang.RuntimeException: Validation failed
+	at com.employee.service.EmployeeValidationService.validateOnboardingData(EmployeeValidationService.java:149)
+	at com.employee.service.EmployeeOnboardingService.generateOrValidateTempPayrollId(EmployeeOnboardingService.java:67)
+	at com.employee.service.EmployeeOnboardingServiceTest.lambda$testGenerateOrValidateTempPayrollId_ValidationFailure$1(EmployeeOnboardingServiceTest.java:89)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:53)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:35)
+	at org.junit.jupiter.api.Assertions.assertThrows(Assertions.java:3128)
+	at com.employee.service.EmployeeOnboardingServiceTest.testGenerateOrValidateTempPayrollId_ValidationFailure(EmployeeOnboardingServiceTest.java:89)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:775)
+	at org.junit.platform.commons.support.ReflectionSupport.invokeMethod(ReflectionSupport.java:479)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:161)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:152)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:91)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:112)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:94)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:93)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:87)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$7(TestMethodTestDescriptor.java:216)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:212)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:137)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:69)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:156)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:160)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:160)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:201)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:170)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:94)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:59)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:142)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.junit.platform.launcher.core.InterceptingLauncher.lambda$execute$1(InterceptingLauncher.java:39)
+	at org.junit.platform.launcher.core.ClasspathAlignmentCheckingLauncherInterceptor.intercept(ClasspathAlignmentCheckingLauncherInterceptor.java:25)
+	at org.junit.platform.launcher.core.InterceptingLauncher.execute(InterceptingLauncher.java:38)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.apache.maven.surefire.junitplatform.LauncherAdapter.executeWithoutCancellationToken(LauncherAdapter.java:60)
+	at org.apache.maven.surefire.junitplatform.LauncherAdapter.execute(LauncherAdapter.java:52)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:203)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:168)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:136)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+11:40:30.247 [main] INFO com.employee.service.EmployeeOnboardingService -- Creating NEW employee and generating/validating temp_payroll_id. HR Employee ID (created_by): 100
+11:40:30.247 [main] INFO com.employee.service.EmployeeOnboardingService -- Base key for temp_payroll_id generation using HR Employee's campus code: TEMP101
+11:40:30.247 [main] INFO com.employee.service.EmployeeOnboardingService -- Received values - tempPayrollId: 'TEMP1010001', aadharNum: '123456789012', phoneNumber: 9876543210
+11:40:30.247 [main] INFO com.employee.service.EmployeeOnboardingService -- tempPayrollId provided from frontend: TEMP1010001
+11:40:30.248 [main] INFO com.employee.service.EmployeeOnboardingService -- ? tempPayrollId 'TEMP1010001' found in Employee table (emp_id: 1000) but NOT in SkillTestDetails. UPDATE MODE: Will update existing employee and email if provided.
+11:40:30.248 [main] INFO com.employee.service.EmployeeOnboardingService -- ? All validations passed. Proceeding with entity preparation and database save...
+11:40:30.248 [main] INFO com.employee.service.EmployeeOnboardingService -- ? UPDATE MODE: Updating existing employee (emp_id: 1000)
+11:40:30.249 [main] INFO com.employee.service.EmployeeOnboardingService -- Created new EmpDetails for employee (emp_id: 1000)
+11:40:30.249 [main] INFO com.employee.service.EmployeeOnboardingService -- Created new EmpPfDetails for employee (emp_id: 1000)
+11:40:30.250 [main] INFO com.employee.service.EmployeeOnboardingService -- ? Successfully UPDATED employee (emp_id: 1000) with tempPayrollId 'TEMP1010001'. Updated by HR Employee (emp_id: 100)
+11:40:30.255 [main] INFO com.employee.service.EmployeeOnboardingService -- Creating NEW employee and generating/validating temp_payroll_id. HR Employee ID (created_by): 100
+11:40:30.256 [main] INFO com.employee.service.EmployeeOnboardingService -- Base key for temp_payroll_id generation using HR Employee's campus code: TEMP101
+11:40:30.256 [main] INFO com.employee.service.EmployeeOnboardingService -- Received values - tempPayrollId: 'null', aadharNum: '123456789012', phoneNumber: 9876543210
+11:40:30.256 [main] INFO com.employee.service.EmployeeOnboardingService -- tempPayrollId NOT provided from frontend. Checking aadhar OR phone in SkillTestDetails, Employee, and EmpDetails tables...
+11:40:30.256 [main] INFO com.employee.service.EmployeeOnboardingService -- Employee with phone number '9876543210' exists but is INACTIVE (emp_id: 1700). Allowing new tempPayrollId generation.
+11:40:30.257 [main] INFO com.employee.service.EmployeeOnboardingService -- Employee NOT found in SkillTestDetails, Employee, or EmpDetails tables. Generating new tempPayrollId...
+11:40:30.257 [main] INFO com.employee.service.EmployeeOnboardingService -- Max tempPayrollId in SkillTestDetails: null
+11:40:30.257 [main] INFO com.employee.service.EmployeeOnboardingService -- Max tempPayrollId in Employee: null
+11:40:30.257 [main] INFO com.employee.service.EmployeeOnboardingService -- Generated new tempPayrollId: TEMP1010001 (next value: 1)
+11:40:30.257 [main] INFO com.employee.service.EmployeeOnboardingService -- ? All validations passed. Proceeding with entity preparation and database save...
+11:40:30.257 [main] INFO com.employee.service.EmployeeOnboardingService -- ? INSERT MODE: Creating new employee with temp_payroll_id: TEMP1010001 (app status set to 'Incompleted')
+11:40:30.259 [main] INFO com.employee.service.EmployeeOnboardingService -- Created new EmpDetails for employee (emp_id: 1800)
+11:40:30.259 [main] INFO com.employee.service.EmployeeOnboardingService -- Created new EmpPfDetails for employee (emp_id: 1800)
+11:40:30.259 [main] INFO com.employee.service.EmployeeOnboardingService -- ? Successfully created NEW employee (emp_id: 1800) with tempPayrollId 'TEMP1010001'. Created by HR Employee (emp_id: 100)
+[INFO] Tests run: 22, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.621 s -- in com.employee.service.EmployeeOnboardingServiceTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 22, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jacoco:0.8.11:report (report) @ EmployeeModule ---
+[INFO] Loading execution data file C:\Users\ADMIN\Desktop\payment\employeeModule\FinalEmployeeModuleWithpuChanges\target\jacoco.exec
+[INFO] Analyzed bundle 'EmployeeModule' with 41 classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  11.369 s
+[INFO] Finished at: 2026-02-12T11:40:31+05:30
+[INFO] ------------------------------------------------------------------------
